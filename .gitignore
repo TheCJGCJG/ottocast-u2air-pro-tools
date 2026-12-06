@@ -1,0 +1,17 @@
+# Never commit firmware images or anything unpacked from them
+work/
+*.img
+*.swu
+*.cpio
+*.squashfs
+customer
+kernel
+*.sha256
+.DS_Store
+
+# Car/adapter-specific captures and Python caches
+__pycache__/
+lyHidDes.bin
+iapinfo.bin
+test.plist
+*.plist

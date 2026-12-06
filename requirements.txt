@@ -1,0 +1,4 @@
+# Only the emulator tests and the analysis helpers need this. The image builders use python3's standard library.
+# Other tools they call: curl, bsdtar, mksquashfs/unsquashfs (brew install squashfs), clang with the ARM target
+# (only if you rebuild the capture patch) and objdump with ARM support (llvm-objdump works).
+unicorn>=2.0
